@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "kind": "skybox",
+  "asset_id": "realistic-morning-cloud-sea",
+  "display_name": "写実・朝・遥かな雲海",
+  "texture_naming": "Textures/T_<id>_<type>; <type> is the last _ token",
+  "projection": "equirectangular",
+  "dynamic_range": "ldr",
+  "sun_azimuth_deg": null,
+  "tags": [
+    "type:skybox",
+    "style:realistic",
+    "time:morning",
+    "scene:cloud-sea",
+    "weather:clear",
+    "use:background",
+    "horizon:panorama"
+  ],
+  "textures": [
+    {
+      "file": "Textures/T_realistic-morning-cloud-sea_Skybox.png",
+      "type": "Skybox",
+      "colorspace": "sRGB",
+      "wrap": "clamp",
+      "size_px": [
+        4096,
+        2048
+      ],
+      "filter": "bilinear",
+      "mipmaps": false
+    }
+  ],
+  "unity": {
+    "shader": "Skybox/Panoramic",
+    "mapping": "LatitudeLongitude",
+    "image_type": "360",
+    "texture_shape": "2D",
+    "max_size": 4096
+  }
+}
